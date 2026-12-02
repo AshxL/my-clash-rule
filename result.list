@@ -1,6 +1,6 @@
 # Auto-generated rule list
 # File 2 Source: 远程下载
-# Total: 55591
+# Total: 55589
 DOMAIN,3dna.nationbuilder.com
 DOMAIN,a-tiles.locationiq.com
 DOMAIN,a.gawby.com
@@ -5470,6 +5470,7 @@ DOMAIN-SUFFIX,alibabacloud.com.hk
 DOMAIN-SUFFIX,alibabacloud.com.my
 DOMAIN-SUFFIX,alibabacloud.com.sg
 DOMAIN-SUFFIX,alibabacloud.com.tw
+DOMAIN-SUFFIX,alibabacloudsso.com
 DOMAIN-SUFFIX,alice.xfu.jp
 DOMAIN-SUFFIX,alicloud.com
 DOMAIN-SUFFIX,aliengu.com
@@ -6551,7 +6552,6 @@ DOMAIN-SUFFIX,apple.co.th
 DOMAIN-SUFFIX,apple.co.uk
 DOMAIN-SUFFIX,apple.com
 DOMAIN-SUFFIX,apple.com.af
-DOMAIN-SUFFIX,apple.com.akadns.net
 DOMAIN-SUFFIX,apple.com.au
 DOMAIN-SUFFIX,apple.com.bo
 DOMAIN-SUFFIX,apple.com.br
@@ -13651,7 +13651,6 @@ DOMAIN-SUFFIX,conan.xxx
 DOMAIN-SUFFIX,conda.io
 DOMAIN-SUFFIX,conectapp.mx
 DOMAIN-SUFFIX,confessionalanglicans.faithweb.com
-DOMAIN-SUFFIX,configuration-lb.ls-apple.com.akadns.net
 DOMAIN-SUFFIX,configuration.apple.com
 DOMAIN-SUFFIX,configuration.apple.com.akadns.net
 DOMAIN-SUFFIX,confirmedvpn.com
@@ -52537,7 +52536,6 @@ DOMAIN-SUFFIX,wwr-stardom.com
 DOMAIN-SUFFIX,wwtbam.com
 DOMAIN-SUFFIX,www-98198.tw
 DOMAIN-SUFFIX,www-bestbuystores.com
-DOMAIN-SUFFIX,www-cdn.icloud.com.akadns.net
 DOMAIN-SUFFIX,www-cpk06.com
 DOMAIN-SUFFIX,www-dc1-n1.sparklabs.com
 DOMAIN-SUFFIX,www-facebook.com
