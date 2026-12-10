@@ -1,6 +1,6 @@
 # Auto-generated rule list
 # File 2 Source: 远程下载
-# Total: 54152
+# Total: 54151
 DOMAIN,3dna.nationbuilder.com
 DOMAIN,a-tiles.locationiq.com
 DOMAIN,a.gawby.com
@@ -35211,13 +35211,9 @@ DOMAIN-SUFFIX,ntl.edu.tw
 DOMAIN-SUFFIX,ntl.fyi
 DOMAIN-SUFFIX,ntmetro.com.tw
 DOMAIN-SUFFIX,ntnews.com.au
-DOMAIN-SUFFIX,ntp-b.nist.gov
-DOMAIN-SUFFIX,ntp-c.colorado.edu
-DOMAIN-SUFFIX,ntp-d.nist.gov
 DOMAIN-SUFFIX,ntp-os01.ocn.ad.jp
 DOMAIN-SUFFIX,ntp-tk01.ocn.ad.jp
 DOMAIN-SUFFIX,ntp-tk02.ocn.ad.jp
-DOMAIN-SUFFIX,ntp-wwv.nist.gov
 DOMAIN-SUFFIX,ntp.dnsbalance.ring.gr.jp
 DOMAIN-SUFFIX,ntp.fiord.ru
 DOMAIN-SUFFIX,ntp.jst.mfeed.ad.jp
@@ -39404,6 +39400,8 @@ DOMAIN-SUFFIX,qwant.com
 DOMAIN-SUFFIX,qwant.de
 DOMAIN-SUFFIX,qwant.fr
 DOMAIN-SUFFIX,qwant.it
+DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,qwertasdfg.myftp.biz
 DOMAIN-SUFFIX,qwertyuiopzxcvbnm.icu
 DOMAIN-SUFFIX,qwq.moe
@@ -44028,6 +44026,7 @@ DOMAIN-SUFFIX,stcatharinesstandard.ca
 DOMAIN-SUFFIX,stcroixmosquito.com
 DOMAIN-SUFFIX,stcroixmosquitoproject.com
 DOMAIN-SUFFIX,std.stheadline.com
+DOMAIN-SUFFIX,stdtime.gov.hk
 DOMAIN-SUFFIX,stealthex.io
 DOMAIN-SUFFIX,stealthproxy.co.uk
 DOMAIN-SUFFIX,stealthvisitor.com
@@ -46085,15 +46084,19 @@ DOMAIN-SUFFIX,time.android.com
 DOMAIN-SUFFIX,time.apple.com
 DOMAIN-SUFFIX,time.asia.apple.com
 DOMAIN-SUFFIX,time.aws.com
+DOMAIN-SUFFIX,time.chu.nrc.ca
 DOMAIN-SUFFIX,time.cloudflare.com
 DOMAIN-SUFFIX,time.com
 DOMAIN-SUFFIX,time.euro.apple.com
 DOMAIN-SUFFIX,time.facebook.com
 DOMAIN-SUFFIX,time.google.com
 DOMAIN-SUFFIX,time.gov
+DOMAIN-SUFFIX,time.hko.hk
 DOMAIN-SUFFIX,time.is
 DOMAIN-SUFFIX,time.nist.gov
 DOMAIN-SUFFIX,time.nrc.ca
+DOMAIN-SUFFIX,time.smg.gov.mo
+DOMAIN-SUFFIX,time.ufe.cz
 DOMAIN-SUFFIX,time.windows.com
 DOMAIN-SUFFIX,time1.facebook.com
 DOMAIN-SUFFIX,time1.google.com
@@ -48042,15 +48045,11 @@ DOMAIN-SUFFIX,usux.org
 DOMAIN-SUFFIX,usvimosquito.com
 DOMAIN-SUFFIX,usvimosquitoproject.com
 DOMAIN-SUFFIX,ut-assets.com
-DOMAIN-SUFFIX,ut1-time.colorado.edu
 DOMAIN-SUFFIX,ut1-wwv.nist.gov
 DOMAIN-SUFFIX,ut888.com.tw
 DOMAIN-SUFFIX,uta-karaoke.com
 DOMAIN-SUFFIX,utahtibetanassociation.org
 DOMAIN-SUFFIX,utaxi.com.tw
-DOMAIN-SUFFIX,utcnist.colorado.edu
-DOMAIN-SUFFIX,utcnist2.colorado.edu
-DOMAIN-SUFFIX,utcnist3.colorado.edu
 DOMAIN-SUFFIX,utdstc.com
 DOMAIN-SUFFIX,utec.com.tw
 DOMAIN-SUFFIX,utjd.org
