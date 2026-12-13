@@ -1,6 +1,6 @@
 # Auto-generated rule list
 # File 2 Source: 远程下载
-# Total: 54152
+# Total: 54160
 DOMAIN,3dna.nationbuilder.com
 DOMAIN,a-tiles.locationiq.com
 DOMAIN,a.gawby.com
@@ -1782,6 +1782,7 @@ DOMAIN,tiles2.planet.com
 DOMAIN,tiles3.planet.com
 DOMAIN,tileserver.b10s.net
 DOMAIN,time.akamai.com
+DOMAIN,time.smg.gov.mo
 DOMAIN,time.windows.com
 DOMAIN,tn.txxx.tube
 DOMAIN,tomshardware-data.community.forum
@@ -4986,6 +4987,8 @@ DOMAIN-SUFFIX,aiailah.com
 DOMAIN-SUFFIX,aiasahi.jp
 DOMAIN-SUFFIX,aichatting.net
 DOMAIN-SUFFIX,aichpoem.com
+DOMAIN-SUFFIX,aicode.clients.google.com
+DOMAIN-SUFFIX,aicode.clients6.google.com
 DOMAIN-SUFFIX,aicoin.com
 DOMAIN-SUFFIX,aicu.cc
 DOMAIN-SUFFIX,aidc.com.tw
@@ -5443,7 +5446,9 @@ DOMAIN-SUFFIX,aljazeera.com
 DOMAIN-SUFFIX,aljazeera.com.tr
 DOMAIN-SUFFIX,aljazeera.net
 DOMAIN-SUFFIX,alkaidmech.com
+DOMAIN-SUFFIX,alkalicore-pa.clients.google.com
 DOMAIN-SUFFIX,alkalicore-pa.clients6.google.com
+DOMAIN-SUFFIX,alkalimakersuite-pa.clients.google.com
 DOMAIN-SUFFIX,alkalimakersuite-pa.clients6.google.com
 DOMAIN-SUFFIX,alkasir.com
 DOMAIN-SUFFIX,all-english.com.tw
@@ -6122,6 +6127,7 @@ DOMAIN-SUFFIX,anti-coco.top
 DOMAIN-SUFFIX,anticcp.herokuapp.com
 DOMAIN-SUFFIX,antigravity-pa.googleapis.com
 DOMAIN-SUFFIX,antigravity.googleapis.com
+DOMAIN-SUFFIX,antigravity.static.usercontent.goog
 DOMAIN-SUFFIX,antigua.news
 DOMAIN-SUFFIX,antiland.com
 DOMAIN-SUFFIX,antiphishing.nl
@@ -39402,6 +39408,7 @@ DOMAIN-SUFFIX,qwant.de
 DOMAIN-SUFFIX,qwant.fr
 DOMAIN-SUFFIX,qwant.it
 DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,qwen.com
 DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,qwertasdfg.myftp.biz
 DOMAIN-SUFFIX,qwertyuiopzxcvbnm.icu
@@ -50100,6 +50107,7 @@ DOMAIN-SUFFIX,webcams.tv
 DOMAIN-SUFFIX,webcamsdot.net
 DOMAIN-SUFFIX,webcamstats.com
 DOMAIN-SUFFIX,webcamtubexxx.com
+DOMAIN-SUFFIX,webchannel-alkalimakersuite-pa.clients.google.com
 DOMAIN-SUFFIX,webchannel-alkalimakersuite-pa.clients6.google.com
 DOMAIN-SUFFIX,webcheck.jastmp.org
 DOMAIN-SUFFIX,webcitation.org
