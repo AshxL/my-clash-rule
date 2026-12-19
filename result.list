@@ -1,6 +1,6 @@
 # Auto-generated rule list
 # File 2 Source: 远程下载
-# Total: 53712
+# Total: 53678
 DOMAIN,3dna.nationbuilder.com
 DOMAIN,a-tiles.locationiq.com
 DOMAIN,a.gawby.com
@@ -201,9 +201,6 @@ DOMAIN,avatars.dicebear.com
 DOMAIN,avatars.hubspot.net
 DOMAIN,axiecdn.axieinfinity.com
 DOMAIN,az700632.vo.msecnd.net
-DOMAIN,az764295.vo.msecnd.net
-DOMAIN,azure.microsoft.com
-DOMAIN,azuremarketplace.microsoft.com
 DOMAIN,b-tiles.locationiq.com
 DOMAIN,b.manufact.com
 DOMAIN,b.peatio.com
@@ -229,9 +226,9 @@ DOMAIN,blob.jortage.com
 DOMAIN,blob.sololearn.com
 DOMAIN,brand-sdk.kmsmep.com
 DOMAIN,brandwidgets.outtra.com
+DOMAIN,browser-intake-datadoghq.com
 DOMAIN,bucket.noy.asia
 DOMAIN,bucket1.notaku.so
-DOMAIN,builds.dotnet.microsoft.com
 DOMAIN,bundle.5gtb.com
 DOMAIN,bundle.9gtb.com
 DOMAIN,bundle.dyn-rev.app
@@ -718,7 +715,6 @@ DOMAIN,content.powerapps.com
 DOMAIN,content.presspage.com
 DOMAIN,content.wepik.com
 DOMAIN,conversiongorilla.com
-DOMAIN,copilotprodattachments.blob.core.windows.net
 DOMAIN,corp-backend.brevo.com
 DOMAIN,cors-proxy.htmldriven.com
 DOMAIN,courses.myecnu.org
@@ -728,7 +724,6 @@ DOMAIN,cpp-content.bhn.cards
 DOMAIN,craftassets.unraid.net
 DOMAIN,creativajs.altervista.org
 DOMAIN,creative.eizzih.com
-DOMAIN,crl.microsoft.com
 DOMAIN,crl.versign.net
 DOMAIN,crl3.digicert.com
 DOMAIN,crossborder-integration.global-e.com
@@ -762,7 +757,6 @@ DOMAIN,design.keyoxide.org
 DOMAIN,designsystem.brevo.com
 DOMAIN,detectportal.brave-http-only.com
 DOMAIN,dev.visualwebsiteoptimizer.com
-DOMAIN,developer.microsoft.com
 DOMAIN,devicons.railway.com
 DOMAIN,devnull.perfops.net
 DOMAIN,digitalhub.fifa.com
@@ -985,7 +979,6 @@ DOMAIN,images.loox.io
 DOMAIN,images.mathworks.com
 DOMAIN,images.mattel.net
 DOMAIN,images.microcms-assets.io
-DOMAIN,images.mobilism.org
 DOMAIN,images.moegoat.com
 DOMAIN,images.moovitapp.com
 DOMAIN,images.motion.dev
@@ -1243,7 +1236,6 @@ DOMAIN,medone-education.thieme.com
 DOMAIN,meteorclient.com
 DOMAIN,mgx-backend-cdn.metadl.com
 DOMAIN,micro.rubiconproject.com
-DOMAIN,microsoft.com
 DOMAIN,mixin-images.zeromesh.net
 DOMAIN,mma.prnewswire.com
 DOMAIN,mms.businesswire.com
@@ -1251,7 +1243,6 @@ DOMAIN,moderate.cleantalk.org
 DOMAIN,modules.kernelsu.org
 DOMAIN,momentjs.com
 DOMAIN,mparticle.weather.com
-DOMAIN,mscrl.microsoft.com
 DOMAIN,mta.newfold.com
 DOMAIN,mui.com
 DOMAIN,mweb-cdn.karousell.com
@@ -1282,7 +1273,6 @@ DOMAIN,o.n1mp.org
 DOMAIN,oaos-resources.allstate.com
 DOMAIN,objects.hit.moe
 DOMAIN,ocsp.digicert.com
-DOMAIN,ocsp.microsoft.com
 DOMAIN,oneocsp.microsoft.com
 DOMAIN,ood.opsource.net
 DOMAIN,ooo.0o0.ooo
@@ -1301,7 +1291,6 @@ DOMAIN,p.sda1.dev
 DOMAIN,p16-hera-sg.larksuitecdn.com
 DOMAIN,p16-hera-va.larksuitecdn.com
 DOMAIN,pa1.aninoapps.com
-DOMAIN,packages.microsoft.com
 DOMAIN,patterns.hiive.cloud
 DOMAIN,pbs-prod.linustechtips.com
 DOMAIN,pbs.floatplane.com
@@ -1346,27 +1335,6 @@ DOMAIN,previews.fleek.co
 DOMAIN,pro2-ui-assets-s3-fy.myportfolio.com
 DOMAIN,prod-images.rippling.com
 DOMAIN,prod.addictinggames.com
-DOMAIN,prodforza.blob.core.windows.net
-DOMAIN,productionresultssa0.blob.core.windows.net
-DOMAIN,productionresultssa1.blob.core.windows.net
-DOMAIN,productionresultssa10.blob.core.windows.net
-DOMAIN,productionresultssa11.blob.core.windows.net
-DOMAIN,productionresultssa12.blob.core.windows.net
-DOMAIN,productionresultssa13.blob.core.windows.net
-DOMAIN,productionresultssa14.blob.core.windows.net
-DOMAIN,productionresultssa15.blob.core.windows.net
-DOMAIN,productionresultssa16.blob.core.windows.net
-DOMAIN,productionresultssa17.blob.core.windows.net
-DOMAIN,productionresultssa18.blob.core.windows.net
-DOMAIN,productionresultssa19.blob.core.windows.net
-DOMAIN,productionresultssa2.blob.core.windows.net
-DOMAIN,productionresultssa3.blob.core.windows.net
-DOMAIN,productionresultssa4.blob.core.windows.net
-DOMAIN,productionresultssa5.blob.core.windows.net
-DOMAIN,productionresultssa6.blob.core.windows.net
-DOMAIN,productionresultssa7.blob.core.windows.net
-DOMAIN,productionresultssa8.blob.core.windows.net
-DOMAIN,productionresultssa9.blob.core.windows.net
 DOMAIN,proxy.beyondwords.io
 DOMAIN,proxy.csidetm.com
 DOMAIN,public-assets.typeform.com
@@ -1837,8 +1805,6 @@ DOMAIN,video.cdnbye.com
 DOMAIN,videos.elephas.app
 DOMAIN,videos2.edclub.com
 DOMAIN,vip.dytt-img.com
-DOMAIN,vscode.blob.core.windows.net
-DOMAIN,vscode.search.windows.net
 DOMAIN,vsmarketplacebadge.apphb.com
 DOMAIN,vte-eu.readspeaker.com
 DOMAIN,vuejs.org
