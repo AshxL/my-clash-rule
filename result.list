@@ -1,6 +1,6 @@
 # Auto-generated rule list
 # File 2 Source: 远程下载
-# Total: 53678
+# Total: 53691
 DOMAIN,3dna.nationbuilder.com
 DOMAIN,a-tiles.locationiq.com
 DOMAIN,a.gawby.com
@@ -10254,6 +10254,7 @@ DOMAIN-SUFFIX,bollywoodlife.com
 DOMAIN-SUFFIX,bollywoodlyrics.net
 DOMAIN-SUFFIX,bololex.com
 DOMAIN-SUFFIX,bolshevikleninists.com
+DOMAIN-SUFFIX,bolt.new
 DOMAIN-SUFFIX,boltdns.net
 DOMAIN-SUFFIX,bolyfun.com
 DOMAIN-SUFFIX,bombalatimes.com.au
@@ -22488,6 +22489,8 @@ DOMAIN-SUFFIX,gopivotal.net
 DOMAIN-SUFFIX,goporngate.com
 DOMAIN-SUFFIX,goproxing.com
 DOMAIN-SUFFIX,gopulse.com
+DOMAIN-SUFFIX,goq.co.jp
+DOMAIN-SUFFIX,goqsystem.com
 DOMAIN-SUFFIX,goragay.com
 DOMAIN-SUFFIX,gordonchang.com
 DOMAIN-SUFFIX,gordonmoore.com
@@ -30031,6 +30034,9 @@ DOMAIN-SUFFIX,loudtronix.me
 DOMAIN-SUFFIX,louisvuitton.com
 DOMAIN-SUFFIX,loukky.com
 DOMAIN-SUFFIX,lourdes.org.tw
+DOMAIN-SUFFIX,lovable.app
+DOMAIN-SUFFIX,lovable.dev
+DOMAIN-SUFFIX,lovableproject.com
 DOMAIN-SUFFIX,lovart.ai
 DOMAIN-SUFFIX,love-sextoys.co.uk
 DOMAIN-SUFFIX,love100girl.com
@@ -41911,6 +41917,7 @@ DOMAIN-SUFFIX,sha0055.com
 DOMAIN-SUFFIX,sha2075.com
 DOMAIN-SUFFIX,shabi.com
 DOMAIN-SUFFIX,shadbase.com
+DOMAIN-SUFFIX,shadcn.com
 DOMAIN-SUFFIX,shadeyouvpn.com
 DOMAIN-SUFFIX,shadow.cash
 DOMAIN-SUFFIX,shadowcomplex.com
@@ -46744,6 +46751,7 @@ DOMAIN-SUFFIX,turbohide.com
 DOMAIN-SUFFIX,turboimagehost.com
 DOMAIN-SUFFIX,turboimg.net
 DOMAIN-SUFFIX,turbopages.org
+DOMAIN-SUFFIX,turborepo.dev
 DOMAIN-SUFFIX,turborepo.org
 DOMAIN-SUFFIX,turbotax.com
 DOMAIN-SUFFIX,turbovpn.co
@@ -47787,6 +47795,9 @@ DOMAIN-SUFFIX,v.pornditt.com
 DOMAIN-SUFFIX,v.ps
 DOMAIN-SUFFIX,v.recipes
 DOMAIN-SUFFIX,v.redd.it
+DOMAIN-SUFFIX,v0.app
+DOMAIN-SUFFIX,v0.com
+DOMAIN-SUFFIX,v0.dev
 DOMAIN-SUFFIX,v0120230817.sctaff.com
 DOMAIN-SUFFIX,v1.t168.ml
 DOMAIN-SUFFIX,v16.tiktokcdn.com
@@ -48079,7 +48090,9 @@ DOMAIN-SUFFIX,veporno.net
 DOMAIN-SUFFIX,veporns.com
 DOMAIN-SUFFIX,vercal.app
 DOMAIN-SUFFIX,vercel-dns.com
+DOMAIN-SUFFIX,vercel-insights.com
 DOMAIN-SUFFIX,vercel-status.com
+DOMAIN-SUFFIX,vercel-storage.com
 DOMAIN-SUFFIX,vercel.app
 DOMAIN-SUFFIX,vercel.blog
 DOMAIN-SUFFIX,vercel.com
