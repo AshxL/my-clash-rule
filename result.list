@@ -1,6 +1,6 @@
 # Auto-generated rule list
 # File 2 Source: 远程下载
-# Total: 53849
+# Total: 53857
 DOMAIN,3dna.nationbuilder.com
 DOMAIN,a-tiles.locationiq.com
 DOMAIN,a.gawby.com
@@ -4660,11 +4660,14 @@ DOMAIN-SUFFIX,adporn.cc
 DOMAIN-SUFFIX,adpornu.xyz
 DOMAIN-SUFFIX,adrianato.com.br
 DOMAIN-SUFFIX,ads-api.duolingo.com
+DOMAIN-SUFFIX,ads-api.tiktok.com
+DOMAIN-SUFFIX,ads-api.twitter.com
 DOMAIN-SUFFIX,ads-gate.wildberries.ru
 DOMAIN-SUFFIX,ads-img.mozilla.org
 DOMAIN-SUFFIX,ads-integration.rustore.ru
 DOMAIN-SUFFIX,ads-media.wildberries.ru
 DOMAIN-SUFFIX,ads-pixiv.net
+DOMAIN-SUFFIX,ads-sg.tiktok.com
 DOMAIN-SUFFIX,ads-twitter.com
 DOMAIN-SUFFIX,ads.com.vn
 DOMAIN-SUFFIX,ads.dahlmessenger.com
@@ -4673,6 +4676,7 @@ DOMAIN-SUFFIX,ads.icq.com
 DOMAIN-SUFFIX,ads.mozilla.org
 DOMAIN-SUFFIX,ads.rustore.ru
 DOMAIN-SUFFIX,ads.sber.ru
+DOMAIN-SUFFIX,ads.tiktok.com
 DOMAIN-SUFFIX,ads.viqeo.tv
 DOMAIN-SUFFIX,ads.vk.com
 DOMAIN-SUFFIX,ads.vk.ru
@@ -5954,6 +5958,7 @@ DOMAIN-SUFFIX,analtime.org
 DOMAIN-SUFFIX,analvids.com
 DOMAIN-SUFFIX,analytics-adv.ozon.ru
 DOMAIN-SUFFIX,analytics-alv.google.com
+DOMAIN-SUFFIX,analytics-sg.tiktok.com
 DOMAIN-SUFFIX,analytics-stage.wildberries.ru
 DOMAIN-SUFFIX,analytics.cloud.unity3d.com
 DOMAIN-SUFFIX,analytics.facebook.com
@@ -6749,6 +6754,7 @@ DOMAIN-SUFFIX,applezh.com
 DOMAIN-SUFFIX,applf.com
 DOMAIN-SUFFIX,applfe.com
 DOMAIN-SUFFIX,applicationinsights.azure.cn
+DOMAIN-SUFFIX,applicationinsights.azure.com
 DOMAIN-SUFFIX,applicationinsights.io
 DOMAIN-SUFFIX,applicationinsights.net
 DOMAIN-SUFFIX,applle.com
@@ -14923,7 +14929,6 @@ DOMAIN-SUFFIX,dbo15s62lcu1q.cloudfront.net
 DOMAIN-SUFFIX,dbr.ee
 DOMAIN-SUFFIX,dbw9999.com
 DOMAIN-SUFFIX,dc-telemetry.net
-DOMAIN-SUFFIX,dc.applicationinsights.azure.com
 DOMAIN-SUFFIX,dc.services.visualstudio.com
 DOMAIN-SUFFIX,dc0062.com
 DOMAIN-SUFFIX,dc0064.com
@@ -25907,7 +25912,6 @@ DOMAIN-SUFFIX,imuzik.com.vn
 DOMAIN-SUFFIX,imzog.com
 DOMAIN-SUFFIX,in
 DOMAIN-SUFFIX,in-bank.ru
-DOMAIN-SUFFIX,in.applicationinsights.azure.com
 DOMAIN-SUFFIX,in.flnet.org
 DOMAIN-SUFFIX,in.gr
 DOMAIN-SUFFIX,in01.icu
@@ -26220,6 +26224,7 @@ DOMAIN-SUFFIX,instructure-uploads-apse2.s3.ap-southeast-2.amazonaws.com
 DOMAIN-SUFFIX,instructure.com
 DOMAIN-SUFFIX,insuedthueringen.de
 DOMAIN-SUFFIX,insuyo.xyz
+DOMAIN-SUFFIX,int-azure-api.net
 DOMAIN-SUFFIX,intagram.com
 DOMAIN-SUFFIX,intagrm.com
 DOMAIN-SUFFIX,intc.com
@@ -29824,7 +29829,6 @@ DOMAIN-SUFFIX,live-cdn.xzxwhcb.com
 DOMAIN-SUFFIX,live-kino.ru
 DOMAIN-SUFFIX,live-patreon-marketing.pantheonsite.io
 DOMAIN-SUFFIX,live-video.net
-DOMAIN-SUFFIX,live.applicationinsights.azure.com
 DOMAIN-SUFFIX,live.com
 DOMAIN-SUFFIX,live.com.au
 DOMAIN-SUFFIX,live.com.tw
@@ -39925,6 +39929,7 @@ DOMAIN-SUFFIX,register.appattest.apple.com
 DOMAIN-SUFFIX,registercitizen.com
 DOMAIN-SUFFIX,registerhulu.com
 DOMAIN-SUFFIX,registeridm.com
+DOMAIN-SUFFIX,regprivate.ru
 DOMAIN-SUFFIX,regus.com
 DOMAIN-SUFFIX,rei5.cleansite.us
 DOMAIN-SUFFIX,reifporn.de
@@ -43773,6 +43778,7 @@ DOMAIN-SUFFIX,starofmysore.com
 DOMAIN-SUFFIX,starott.com
 DOMAIN-SUFFIX,starp2p.com
 DOMAIN-SUFFIX,starplus.com
+DOMAIN-SUFFIX,starrails.com
 DOMAIN-SUFFIX,starryai.com
 DOMAIN-SUFFIX,starship-ent.com
 DOMAIN-SUFFIX,starsze.icu
@@ -43843,6 +43849,8 @@ DOMAIN-SUFFIX,stats.dev.telega.info
 DOMAIN-SUFFIX,stats.rustore.ru
 DOMAIN-SUFFIX,stats.telega.info
 DOMAIN-SUFFIX,stats.vk-portal.net
+DOMAIN-SUFFIX,stats.wordpress.com
+DOMAIN-SUFFIX,stats.wp.com
 DOMAIN-SUFFIX,statsmakemecry.com
 DOMAIN-SUFFIX,statstory.com
 DOMAIN-SUFFIX,statul-paralel.ro
