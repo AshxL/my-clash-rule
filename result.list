@@ -1,6 +1,6 @@
 # Auto-generated rule list
 # File 2 Source: 远程下载
-# Total: 53865
+# Total: 53866
 DOMAIN,3dna.nationbuilder.com
 DOMAIN,a-tiles.locationiq.com
 DOMAIN,a.gawby.com
@@ -46725,6 +46725,7 @@ DOMAIN-SUFFIX,tsyum.com
 DOMAIN-SUFFIX,tszai.org.tw
 DOMAIN-SUFFIX,tt
 DOMAIN-SUFFIX,tt-rss.org
+DOMAIN-SUFFIX,tt.ru
 DOMAIN-SUFFIX,tt033.com
 DOMAIN-SUFFIX,tt1069.com
 DOMAIN-SUFFIX,tt27.tv
